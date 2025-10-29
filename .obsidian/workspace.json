@@ -1,0 +1,207 @@
+{
+  "main": {
+    "id": "d7488e1006bcea91",
+    "type": "split",
+    "children": [
+      {
+        "id": "c13f48a4dfea74a7",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "16a3e0681f7c0dc8",
+            "type": "leaf",
+            "state": {
+              "type": "canvas",
+              "state": {
+                "file": "Untitled 2.canvas",
+                "viewState": {
+                  "x": 0,
+                  "y": 0,
+                  "zoom": 0
+                }
+              },
+              "icon": "lucide-layout-dashboard",
+              "title": "Untitled 2"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "fb4ab1b38fbbda6e",
+    "type": "split",
+    "children": [
+      {
+        "id": "fd787b61f82170f9",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "6730b3e2b7febe47",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "ad536b3d2ca22aaa",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "8e0b435f963da2a7",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "8ad3ab4cf3207dd1",
+    "type": "split",
+    "children": [
+      {
+        "id": "03b40f6b2714bc5f",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "8da9bca8ed673878",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Electronics/Extra.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Extra"
+            }
+          },
+          {
+            "id": "df2ec61b56435277",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Electronics/Extra.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Extra"
+            }
+          },
+          {
+            "id": "744cd49d4d6efc72",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "b67e43336bb92176",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Untitled 2.canvas",
+                "followCursor": true,
+                "showSearch": true,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Untitled 2"
+            }
+          }
+        ],
+        "currentTab": 3
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "obsidian-git:Open Git source control": false
+    }
+  },
+  "active": "16a3e0681f7c0dc8",
+  "lastOpenFiles": [
+    "Untitled 2.canvas",
+    "Untitled 2.base",
+    "Untitled 1.canvas",
+    "Untitled 1.base",
+    "DCS/COMBINATIONAL AND SEQUENTIAL CIRCUITS.md",
+    "Half adder ed.png",
+    "Half adder.png",
+    "Electronics/Steady State AC circuit analysis.md",
+    "Electronics/Power.md",
+    "Electronics/Phasors.md",
+    "Electronics/Phasor Relationship For Circuit Elements.md",
+    "Electronics/Impedance.md",
+    "Electronics/Admittance.md",
+    "Graph.png",
+    "Untitled.base",
+    "Untitled 7.base",
+    "Untitled 6.base",
+    "Untitled 5.base",
+    "Electronics/Extra.md",
+    "Untitled 3.base",
+    "Untitled.canvas",
+    "Untitled 4.base",
+    "IV graph.png",
+    "Graph 1.png",
+    "Electronics",
+    "DCS",
+    "2025-10-20.md",
+    "2025-10-12.md"
+  ]
+}
